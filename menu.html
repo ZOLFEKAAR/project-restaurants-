@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم الشرق | قائمة الطعام</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils me-2"></i>مطعم الشرق
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">قائمة الطعام</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <button class="btn btn-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                    <i class="fas fa-shopping-cart me-1"></i> اطلب الآن
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>قائمة الطعام</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li>
+                    <li class="breadcrumb-item active">قائمة الطعام</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- MENU FILTER -->
+    <section class="menu-section py-5">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="menu-filter text-center mb-5">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="appetizers">مقبلات</button>
+                <button class="filter-btn" data-filter="grills">مشويات</button>
+                <button class="filter-btn" data-filter="main">أطباق رئيسية</button>
+                <button class="filter-btn" data-filter="desserts">حلويات</button>
+                <button class="filter-btn" data-filter="drinks">مشروبات</button>
+            </div>
+
+            <!-- APPETIZERS -->
+            <div class="menu-category mb-5">
+                <h3 class="category-title"><i class="fas fa-pepper-hot me-2"></i>المقبلات</h3>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=120" alt="حمص">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>حمص بالطحينة</h5>
+                                    <span class="menu-price">$6.99</span>
+                                </div>
+                                <p>حمص كريمي بالطحينة وزيت الزيتون</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=120" alt="تبولة">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>تبولة</h5>
+                                    <span class="menu-price">$5.99</span>
+                                </div>
+                                <p>بقدونس طازج مع بندورة وبرغل ناعم</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=120" alt="فتوش">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>فتوش</h5>
+                                    <span class="menu-price">$5.99</span>
+                                </div>
+                                <p>سلطة فتوش مع خبز محمص ودبس الرمان</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=120" alt="متبل">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>متبل باذنجان</h5>
+                                    <span class="menu-price">$6.49</span>
+                                </div>
+                                <p>باذنجان مشوي مع طحينة وزيت زيتون</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GRILLS -->
+            <div class="menu-category mb-5">
+                <h3 class="category-title"><i class="fas fa-fire me-2"></i>المشويات</h3>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=120" alt="مشاوي">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>مشاوي مشكلة</h5>
+                                    <span class="menu-price">$25.99</span>
+                                </div>
+                                <p>تشكيلة كباب وشقف وريش غنم</p>
+                                <span class="badge bg-danger mb-2">الأكثر مبيعاً</span>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=120" alt="شاورما">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>شاورما لحم</h5>
+                                    <span class="menu-price">$9.99</span>
+                                </div>
+                                <p>شاورما لحم طازجة مع صلصة طحينة</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=120" alt="كباب">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>كباب لحم</h5>
+                                    <span class="menu-price">$14.99</span>
+                                </div>
+                                <p>كباب لحم مفروم متبل على الفحم</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1432139509613-5c4255a1d7e2?w=120" alt="دجاج مشوي">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>دجاج مشوي</h5>
+                                    <span class="menu-price">$12.99</span>
+                                </div>
+                                <p>نصف دجاجة مشوية مع ثومية</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAIN DISHES -->
+            <div class="menu-category mb-5">
+                <h3 class="category-title"><i class="fas fa-drumstick-bite me-2"></i>أطباق رئيسية</h3>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=120" alt="كبسة">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>كبسة لحم</h5>
+                                    <span class="menu-price">$18.99</span>
+                                </div>
+                                <p>أرز بسمتي مع لحم غنم وتوابل خاصة</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=120" alt="مندي">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>مندي دجاج</h5>
+                                    <span class="menu-price">$15.99</span>
+                                </div>
+                                <p>مندي دجاج مع أرز بسمتي ودقوس</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESSERTS -->
+            <div class="menu-category mb-5">
+                <h3 class="category-title"><i class="fas fa-ice-cream me-2"></i>الحلويات</h3>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?w=120" alt="كنافة">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>كنافة نابلسية</h5>
+                                    <span class="menu-price">$8.99</span>
+                                </div>
+                                <p>كنافة بالجبنة مع قطر وفستق حلبي</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=120" alt="بقلاوة">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>بقلاوة</h5>
+                                    <span class="menu-price">$7.99</span>
+                                </div>
+                                <p>بقلاوة تركية بالفستق والقطر</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DRINKS -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fas fa-glass-cheers me-2"></i>المشروبات</h3>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=120" alt="عصير">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>عصير طازج</h5>
+                                    <span class="menu-price">$4.99</span>
+                                </div>
+                                <p>برتقال، مانجو، فراولة، أو ليمون بالنعنع</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=120" alt="شاي">
+                            <div class="menu-item-info">
+                                <div class="d-flex justify-content-between">
+                                    <h5>شاي عربي</h5>
+                                    <span class="menu-price">$2.99</span>
+                                </div>
+                                <p>شاي أحمر مع نعنع أو ميرمية</p>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    أضف للطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container text-center py-4">
+            <p>&copy; 2024 مطعم الشرق. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- ORDER MODAL -->
+    <div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-custom">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fas fa-shopping-cart me-2"></i>إضافة للطلب</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">الاسم</label>
+                            <input type="text" class="form-control" placeholder="أدخل اسمك">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">رقم الهاتف</label>
+                            <input type="tel" class="form-control" placeholder="05xxxxxxxx">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">العنوان</label>
+                            <input type="text" class="form-control" placeholder="عنوان التوصيل">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">الكمية</label>
+                            <input type="number" class="form-control" value="1" min="1">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">ملاحظات</label>
+                            <textarea class="form-control" rows="2" placeholder="أي طلبات خاصة؟"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                    <button type="button" class="btn btn-golden">
+                        <i class="fas fa-paper-plane me-1"></i> إرسال الطلب
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

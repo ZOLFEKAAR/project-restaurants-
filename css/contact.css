@@ -1,0 +1,256 @@
+/* ========================================
+   مطعم الشرق - صفحة اتصل بنا
+   ======================================== */
+
+:root {
+    --golden: #d4a745;
+    --golden-dark: #b8912e;
+    --golden-light: #f0d78c;
+    --dark: #1a1a2e;
+    --dark-2: #16213e;
+    --dark-3: #0f3460;
+    --white: #ffffff;
+    --gray: #b0b0b0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+/* ===== REUSABLE ===== */
+.btn-golden {
+    background: linear-gradient(135deg, var(--golden), var(--golden-dark));
+    color: var(--dark); border: none; font-weight: 700;
+    padding: 10px 25px; border-radius: 50px; transition: all 0.3s ease;
+}
+.btn-golden:hover {
+    background: linear-gradient(135deg, var(--golden-light), var(--golden));
+    color: var(--dark); transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(212, 167, 69, 0.4);
+}
+.text-golden { color: var(--golden) !important; }
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: rgba(26, 26, 46, 0.95);
+    /* backdrop-filter: blur(10px); */
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(212, 167, 69, 0.1);
+}
+.navbar-brand {
+    font-size: 1.5rem; font-weight: 900; color: var(--golden) !important;
+}
+.nav-link {
+    color: var(--white) !important; font-weight: 600; margin: 0 10px;
+    position: relative; padding: 5px 0 !important;
+}
+.nav-link::after {
+    content: ''; position: absolute; bottom: 0; right: 0;
+    width: 0; height: 2px; background: var(--golden); transition: width 0.3s ease;
+}
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.nav-link.active { color: var(--golden) !important; }
+
+/* ===== PAGE HEADER ===== */
+.page-header {
+    height: 350px;
+    background: url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1920') center/cover no-repeat;
+    position: relative;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; margin-top: 70px;
+}
+.page-header-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(26, 26, 46, 0.85);
+}
+.page-header h1 {
+    position: relative; z-index: 2;
+    font-size: 3rem; font-weight: 900; margin-bottom: 10px;
+}
+.page-header .breadcrumb { position: relative; z-index: 2; }
+.page-header .breadcrumb-item a { color: var(--golden); }
+.page-header .breadcrumb-item.active { color: var(--gray); }
+
+/* ===== CONTACT INFO CARDS ===== */
+.contact-info-section {
+    background: var(--dark-2);
+}
+.contact-info-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px 25px;
+    transition: all 0.3s ease;
+}
+.contact-info-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(212, 167, 69, 0.3);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.contact-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--golden), var(--golden-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.8rem;
+    color: var(--dark);
+}
+.contact-info-card h5 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.contact-info-card p {
+    color: var(--gray);
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-form-section {
+    background: var(--dark);
+}
+.contact-form-wrapper {
+    background: var(--dark-2);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px;
+}
+.contact-form-wrapper h3 {
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: var(--golden);
+}
+.contact-form-wrapper > p {
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+.contact-form-wrapper .form-control,
+.contact-form-wrapper .form-select {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    border-radius: 10px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+.contact-form-wrapper .form-control:focus,
+.contact-form-wrapper .form-select:focus {
+    border-color: var(--golden);
+    box-shadow: 0 0 0 3px rgba(212, 167, 69, 0.1);
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--white);
+}
+.contact-form-wrapper .form-control::placeholder {
+    color: var(--gray);
+}
+.contact-form-wrapper .form-label {
+    color: var(--golden);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.contact-form-wrapper .form-select option {
+    background: var(--dark-2);
+    color: var(--white);
+}
+
+/* ===== MAP ===== */
+.map-wrapper h3 {
+    font-weight: 900;
+    color: var(--golden);
+    margin-bottom: 20px;
+}
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid rgba(212, 167, 69, 0.2);
+}
+
+/* ===== OPENING HOURS ===== */
+.opening-hours {
+    background: var(--dark-2);
+    border-radius: 15px;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.opening-hours h5 {
+    color: var(--golden);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.opening-hours .table {
+    margin: 0;
+}
+.opening-hours .table td {
+    padding: 8px 0;
+    border: none;
+    font-weight: 600;
+}
+
+/* ===== SUCCESS MODAL ===== */
+.modal-custom {
+    background: var(--dark-2);
+    border: 1px solid rgba(212, 167, 69, 0.2);
+    border-radius: 20px;
+}
+.success-icon {
+    font-size: 5rem;
+    color: #2ecc71;
+    margin-bottom: 20px;
+    animation: scaleIn 0.5s ease;
+}
+.modal-custom h3 {
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+.modal-custom p {
+    color: var(--gray);
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+
+/* ===== FOOTER ===== */
+.footer-section {
+    background: var(--dark-2);
+    border-top: 1px solid rgba(212, 167, 69, 0.1);
+    color: var(--gray);
+}
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.footer-social a {
+    width: 45px;
+    height: 45px;
+    background: rgba(212, 167, 69, 0.1);
+    border: 1px solid rgba(212, 167, 69, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--golden);
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+.footer-social a:hover {
+    background: var(--golden);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .page-header h1 { font-size: 2rem; }
+    .contact-form-wrapper { padding: 25px; }
+}

@@ -1,0 +1,243 @@
+/* ========================================
+   مطعم الشرق - صفحة من نحن
+   ======================================== */
+
+:root {
+    --golden: #d4a745;
+    --golden-dark: #b8912e;
+    --golden-light: #f0d78c;
+    --dark: #1a1a2e;
+    --dark-2: #16213e;
+    --dark-3: #0f3460;
+    --white: #ffffff;
+    --gray: #b0b0b0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+/* ===== REUSABLE ===== */
+.btn-golden {
+    background: linear-gradient(135deg, var(--golden), var(--golden-dark));
+    color: var(--dark); border: none; font-weight: 700;
+    padding: 10px 25px; border-radius: 50px; transition: all 0.3s ease;
+}
+.btn-golden:hover {
+    background: linear-gradient(135deg, var(--golden-light), var(--golden));
+    color: var(--dark); transform: translateY(-2px);
+}
+.text-golden { color: var(--golden) !important; }
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: rgba(26, 26, 46, 0.95);
+    /* backdrop-filter: blur(10px); */
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(212, 167, 69, 0.1);
+}
+.navbar-brand {
+    font-size: 1.5rem; font-weight: 900; color: var(--golden) !important;
+}
+.nav-link {
+    color: var(--white) !important; font-weight: 600; margin: 0 10px;
+    position: relative; padding: 5px 0 !important;
+}
+.nav-link::after {
+    content: ''; position: absolute; bottom: 0; right: 0;
+    width: 0; height: 2px; background: var(--golden); transition: width 0.3s ease;
+}
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.nav-link.active { color: var(--golden) !important; }
+
+/* ===== PAGE HEADER ===== */
+.page-header {
+    height: 350px;
+    background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920') center/cover no-repeat;
+    position: relative;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; margin-top: 70px;
+}
+.page-header-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(26, 26, 46, 0.85);
+}
+.page-header h1 {
+    position: relative; z-index: 2;
+    font-size: 3rem; font-weight: 900; margin-bottom: 10px;
+}
+.page-header .breadcrumb { position: relative; z-index: 2; }
+.page-header .breadcrumb-item a { color: var(--golden); }
+.page-header .breadcrumb-item.active { color: var(--gray); }
+
+/* ===== SECTION HEADERS ===== */
+.section-badge {
+    display: inline-block;
+    background: rgba(212, 167, 69, 0.15);
+    color: var(--golden);
+    padding: 5px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.section-title {
+    font-size: 2.5rem; font-weight: 900; margin-bottom: 15px;
+}
+
+/* ===== STORY SECTION ===== */
+.story-section {
+    background: var(--dark);
+}
+.story-images {
+    position: relative;
+}
+.story-images .main-img {
+    width: 100%;
+    max-width: 450px;
+}
+.story-images .float-img {
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid var(--dark);
+}
+.story-content p {
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+.story-features {
+    margin-top: 20px;
+}
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+.feature-item i {
+    color: var(--golden);
+    font-size: 1.2rem;
+}
+
+/* ===== TEAM SECTION ===== */
+.team-section {
+    background: var(--dark-2);
+}
+.team-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+}
+.team-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(212, 167, 69, 0.3);
+}
+.team-img {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.team-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid var(--golden);
+    border-radius: 50%;
+}
+.team-social {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    background: rgba(26, 26, 46, 0.8);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.team-card:hover .team-social {
+    opacity: 1;
+}
+.team-social a {
+    color: var(--golden);
+    font-size: 1.1rem;
+}
+.team-social a:hover {
+    color: var(--golden-light);
+}
+.team-card h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.team-card p {
+    color: var(--golden);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* ===== GALLERY SECTION ===== */
+.gallery-section {
+    background: var(--dark);
+}
+.gallery-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    height: 250px;
+}
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+.gallery-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(212, 167, 69, 0.3);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+.gallery-overlay i {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+/* ===== FOOTER ===== */
+.footer-section {
+    background: var(--dark-2);
+    border-top: 1px solid rgba(212, 167, 69, 0.1);
+    color: var(--gray);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .page-header h1 { font-size: 2rem; }
+    .section-title { font-size: 1.8rem; }
+    .story-images .float-img { display: none; }
+}

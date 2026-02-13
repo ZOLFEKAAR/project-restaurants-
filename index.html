@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم الشرق | الرئيسية</title>
+    <!-- Bootstrap CSS RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils me-2"></i>مطعم الشرق
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">قائمة الطعام</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <!-- زر الحجز يفتح Modal -->
+                    <button class="btn btn-outline-golden" data-bs-toggle="modal" data-bs-target="#reservationModal">
+                        <i class="fas fa-calendar-check me-1"></i> احجز طاولة
+                    </button>
+                    <button class="btn btn-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                        <i class="fas fa-shopping-cart me-1"></i> اطلب الآن
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <header class="hero-section" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-content">
+                        <span class="hero-badge">
+                            <i class="fas fa-star me-1"></i> أفضل مطعم شرقي 2024
+                        </span>
+                        <h1 class="hero-title">
+                            نكهات أصيلة من
+                            <span class="text-golden">قلب الشرق</span>
+                        </h1>
+                        <p class="hero-text">
+                            استمتع بتجربة طعام استثنائية مع أشهى المأكولات الشرقية المحضرة 
+                            بأيدي أمهر الطهاة باستخدام أجود المكونات الطازجة
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="menu.html" class="btn btn-golden btn-lg">
+                                <i class="fas fa-book-open me-2"></i>تصفح القائمة
+                            </a>
+                            <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#videoModal">
+                                <i class="fas fa-play-circle me-2"></i>شاهد الفيديو
+                            </button>
+                        </div>
+                        <div class="hero-stats mt-4">
+                            <div class="stat-item">
+                                <h3>15+</h3>
+                                <p>سنوات خبرة</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>200+</h3>
+                                <p>وصفة مميزة</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>50K+</h3>
+                                <p>عميل سعيد</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section class="features-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h5>توصيل سريع</h5>
+                        <p>توصيل مجاني خلال 30 دقيقة</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h5>مكونات طازجة</h5>
+                        <p>نستخدم أجود المكونات الطبيعية</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h5>جودة عالية</h5>
+                        <p>حاصلون على شهادات جودة عالمية</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h5>دعم 24/7</h5>
+                        <p>خدمة عملاء على مدار الساعة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== POPULAR DISHES ========== -->
+    <section class="popular-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">الأكثر طلباً</span>
+                <h2 class="section-title">أطباقنا المميزة</h2>
+                <p class="section-subtitle">اكتشف أشهى الأطباق التي يحبها عملاؤنا</p>
+            </div>
+            <div class="row g-4">
+                <!-- Dish 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="dish-card">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400" alt="مشاوي مشكلة">
+                            <span class="dish-badge">الأكثر مبيعاً</span>
+                            <div class="dish-overlay">
+                                <button class="btn btn-golden btn-sm" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    اطلب الآن
+                                </button>
+                            </div>
+                        </div>
+                        <div class="dish-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5>مشاوي مشكلة</h5>
+                                <div class="dish-rating">
+                                    <i class="fas fa-star"></i> 4.9
+                                </div>
+                            </div>
+                            <p>تشكيلة من أفضل اللحوم المشوية على الفحم</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">$25.99</span>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dish 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="dish-card">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400" alt="كبسة لحم">
+                            <span class="dish-badge hot">حار</span>
+                            <div class="dish-overlay">
+                                <button class="btn btn-golden btn-sm" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    اطلب الآن
+                                </button>
+                            </div>
+                        </div>
+                        <div class="dish-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5>كبسة لحم</h5>
+                                <div class="dish-rating">
+                                    <i class="fas fa-star"></i> 4.8
+                                </div>
+                            </div>
+                            <p>كبسة لحم مع أرز بسمتي وتوابل خاصة</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">$18.99</span>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dish 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="dish-card">
+                        <div class="dish-img">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400" alt="فتة حمص">
+                            <span class="dish-badge new">جديد</span>
+                            <div class="dish-overlay">
+                                <button class="btn btn-golden btn-sm" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    اطلب الآن
+                                </button>
+                            </div>
+                        </div>
+                        <div class="dish-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5>فتة حمص</h5>
+                                <div class="dish-rating">
+                                    <i class="fas fa-star"></i> 4.7
+                                </div>
+                            </div>
+                            <p>فتة حمص بالطحينة والزبدة مع صنوبر محمص</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">$12.99</span>
+                                <button class="btn btn-sm btn-outline-golden" data-bs-toggle="modal" data-bs-target="#orderModal">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="menu.html" class="btn btn-golden btn-lg">
+                    عرض القائمة كاملة <i class="fas fa-arrow-left ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SPECIAL OFFER ========== -->
+    <section class="offer-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="offer-content">
+                        <span class="offer-badge">عرض خاص</span>
+                        <h2>خصم <span class="text-golden">30%</span> على الطلب الأول</h2>
+                        <p>استمتع بخصم حصري على طلبك الأول عبر الموقع. العرض لفترة محدودة!</p>
+                        <div class="offer-timer d-flex gap-3 my-4">
+                            <div class="timer-box">
+                                <span class="timer-num">05</span>
+                                <span class="timer-label">أيام</span>
+                            </div>
+                            <div class="timer-box">
+                                <span class="timer-num">12</span>
+                                <span class="timer-label">ساعات</span>
+                            </div>
+                            <div class="timer-box">
+                                <span class="timer-num">30</span>
+                                <span class="timer-label">دقائق</span>
+                            </div>
+                            <div class="timer-box">
+                                <span class="timer-num">45</span>
+                                <span class="timer-label">ثواني</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-golden btn-lg" data-bs-toggle="modal" data-bs-target="#orderModal">
+                            اطلب الآن واحصل على الخصم
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500" alt="عرض خاص" class="img-fluid rounded-4">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-badge">آراء العملاء</span>
+                <h2 class="section-title">ماذا يقول عملاؤنا</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"أفضل مطعم شرقي جربته! الطعام لذيذ جداً والخدمة ممتازة. أنصح الجميع بتجربته."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="أحمد">
+                            <div>
+                                <h6>أحمد محمد</h6>
+                                <small>عميل دائم</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"الأجواء رائعة والطعام شهي. المكان مناسب للعائلات والمناسبات. شكراً مطعم الشرق!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="سارة">
+                            <div>
+                                <h6>سارة أحمد</h6>
+                                <small>عميلة جديدة</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"التوصيل سريع والطعام يصل ساخن. الأسعار معقولة مقارنة بالجودة العالية."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="خالد">
+                            <div>
+                                <h6>خالد العمري</h6>
+                                <small>عميل دائم</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <h3><i class="fas fa-utensils me-2"></i>مطعم الشرق</h3>
+                        <p>نقدم لكم أشهى المأكولات الشرقية بنكهات أصيلة وتجربة طعام لا تُنسى.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>روابط سريعة</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="menu.html">القائمة</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>ساعات العمل</h5>
+                    <ul class="footer-hours">
+                        <li><span>السبت - الخميس</span><span>10 ص - 12 م</span></li>
+                        <li><span>الجمعة</span><span>2 م - 12 م</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>تواصل معنا</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> شارع الملك فهد، الرياض</li>
+                        <li><i class="fas fa-phone"></i> +966 50 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@alsharq.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="text-center">
+                <p>&copy; 2024 مطعم الشرق. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== MODAL: حجز طاولة ========== -->
+    <div class="modal fade" id="reservationModal" tabindex="-1" aria-labelledby="reservationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content modal-custom">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="reservationModalLabel">
+                        <i class="fas fa-calendar-check me-2"></i>احجز طاولتك
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">الاسم الكامل</label>
+                                <input type="text" class="form-control" placeholder="أدخل اسمك">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">رقم الهاتف</label>
+                                <input type="tel" class="form-control" placeholder="05xxxxxxxx">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">البريد الإلكتروني</label>
+                                <input type="email" class="form-control" placeholder="email@example.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">عدد الأشخاص</label>
+                                <select class="form-select">
+                                    <option>1 شخص</option>
+                                    <option>2 شخص</option>
+                                    <option>3 أشخاص</option>
+                                    <option>4 أشخاص</option>
+                                    <option>5 أشخاص</option>
+                                    <option>6+ أشخاص</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">التاريخ</label>
+                                <input type="date" class="form-control">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">الوقت</label>
+                                <input type="time" class="form-control">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">ملاحظات إضافية</label>
+                                <textarea class="form-control" rows="3" placeholder="أي طلبات خاصة؟"></textarea>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                    <button type="button" class="btn btn-golden">
+                        <i class="fas fa-check me-1"></i> تأكيد الحجز
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== MODAL: طلب الآن ========== -->
+    <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content modal-custom">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="orderModalLabel">
+                        <i class="fas fa-shopping-cart me-2"></i>اطلب الآن
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">الاسم الكامل</label>
+                                <input type="text" class="form-control" placeholder="أدخل اسمك">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">رقم الهاتف</label>
+                                <input type="tel" class="form-control" placeholder="05xxxxxxxx">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">العنوان</label>
+                                <input type="text" class="form-control" placeholder="أدخل عنوان التوصيل">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">اختر الطبق</label>
+                                <select class="form-select">
+                                    <option>مشاوي مشكلة - $25.99</option>
+                                    <option>كبسة لحم - $18.99</option>
+                                    <option>فتة حمص - $12.99</option>
+                                    <option>شاورما لحم - $9.99</option>
+                                    <option>مندي دجاج - $15.99</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">الكمية</label>
+                                <input type="number" class="form-control" value="1" min="1">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">ملاحظات</label>
+                                <textarea class="form-control" rows="2" placeholder="بدون بصل، حار، إلخ..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="promoCode">
+                                    <label class="form-check-label" for="promoCode">
+                                        لدي كود خصم
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                    <button type="button" class="btn btn-golden">
+                        <i class="fas fa-paper-plane me-1"></i> إرسال الطلب
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== MODAL: فيديو ========== -->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-dark">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="فيديو المطعم" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
